@@ -128,11 +128,35 @@ Maddie is the director of One Voice Choir this season and has been directing the
 
 After losing touch with music during her time in grad school, Maddie more recently came across the tradition of Circle Singing: singing nondenominational spiritual music for the pure joy of being together in song. Maddie is thrilled to be able to share her skills and this beautiful tradition and lineage of song, which is the birthright of every one of us.
 
-### Our Musicians
+### Ivan Durst, Song Leader + Guitar
 
-This season we're joined by Misty Tomasino, Amanda Rose, Ivan Durst, and Steven Fero.
+![Ivan Durst](images/ivan-durst.jpg)
 
-Not every musician comes to every rehearsal, but they'll all be with us at the concert! Full bios coming soon.
+Ivan is a song leader, guitar teacher and vocal liberation guide. He loves creating spaces for connection and collaboration through music.
+
+### David Isaac, Bass
+
+![David Isaac holding his bass guitar](images/david-isaac.jpg)
+
+David Isaac is a bassist and multi-instrumentalist with roots in funk, R&B, jazz, rock, and Latin music. With bass as his primary instrument, alongside guitar and percussion, his musical expression is grounded in groove, soul, and connection. To David, music is a celebration of life, and he is deeply grateful to share its universal language. He sees music as a beautiful cycle of energy, born in the heart, expressed through the hands, received by the listener, and ultimately returned to the earth from which we all come.
+
+### Misty Tomasino, Multi-instrumentalist
+
+![Misty Tomasino holding her guitar](images/misty-tomasino.jpg)
+
+Born and raised in San Diego, Misty Marie Tomasino is a self-taught multi-instrumentalist, sound healer and sacred song carrier. During her twenties she spent 7 years living in an ashram and eco-village in Costa Rica, where she studied and applied the practice of transpersonal psychology, psychoanalysis, metaphysics, interdisciplinary spirituality and permaculture principles. With over a decade of professional music experience and spiritual practice, she blends her wisdom and talents into a unique path. Guided by the rhythm of her heart, Misty dedicates her music to Great Spirit, Mother Earth, and the Human Heart, creating environments for deep healing, peace, and ecstatic joy.
+
+### Shir Sivan, Percussion
+
+![Shir Sivan](images/shir-sivan.jpg)
+
+A dancer since the age of three, Shir has spent her life exploring the connection between movement, rhythm, and the body. A musician at heart, she discovered her natural connection to percussion when she first played a drum at age 16, feeling an immediate connection to its beat and rhythm. Today, as a somatic practitioner and musician, she weaves music and percussion into her work, using rhythm as a pathway to joy, freedom, and healing. One of her greatest joys is witnessing people let go, reconnect with themselves, and allow the healing power of music and rhythm to touch their souls.
+
+### More Musicians
+
+Amanda Rose and Steven Fero join us this season too. Their bios are coming soon.
+
+Not every musician comes to every rehearsal, but they'll all be with us at the concert!
 
 
 # Recordings

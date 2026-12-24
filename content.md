@@ -146,11 +146,15 @@ David Isaac is a bassist and multi-instrumentalist with roots in funk, R&B, jazz
 
 Born and raised in San Diego, Misty Marie Tomasino is a self-taught multi-instrumentalist, sound healer and sacred song carrier. During her twenties she spent 7 years living in an ashram and eco-village in Costa Rica, where she studied and applied the practice of transpersonal psychology, psychoanalysis, metaphysics, interdisciplinary spirituality and permaculture principles. With over a decade of professional music experience and spiritual practice, she blends her wisdom and talents into a unique path. Guided by the rhythm of her heart, Misty dedicates her music to Great Spirit, Mother Earth, and the Human Heart, creating environments for deep healing, peace, and ecstatic joy.
 
+[Instagram](https://www.instagram.com/misty.tomasino) [Offerings](https://linktr.ee/misty.tomasino)
+
 ### Shir Sivan, Percussion
 
 ![Shir Sivan](images/shir-sivan.jpg)
 
 A dancer since the age of three, Shir has spent her life exploring the connection between movement, rhythm, and the body. A musician at heart, she discovered her natural connection to percussion when she first played a drum at age 16, feeling an immediate connection to its beat and rhythm. Today, as a somatic practitioner and musician, she weaves music and percussion into her work, using rhythm as a pathway to joy, freedom, and healing. One of her greatest joys is witnessing people let go, reconnect with themselves, and allow the healing power of music and rhythm to touch their souls.
+
+[Website](https://www.shireyal.com/) [Instagram](https://www.instagram.com/shir.eyal)
 
 ### More Musicians
 

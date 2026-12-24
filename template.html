@@ -8,7 +8,13 @@
 <meta property="og:title" content="One Voice San Diego: Sing With Us!">
 <meta property="og:description" content="All-levels community choir. Spring 2027: open first rehearsal Jan 13. Big Sing Season Finale May 2 at Balboa Park Recital Hall.">
 <meta property="og:image" content="https://onevoicesandiego.org/images/hero.jpg">
+<link rel="canonical" href="https://onevoicesandiego.org/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onevoicesandiego.org/">
+<meta property="og:site_name" content="One Voice San Diego">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/logo.jpg">
+{{structured_data}}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -70,17 +76,18 @@
   .nav a { text-decoration: none; color: var(--blue-dark); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; }
   .nav a:hover { color: var(--gold); }
 
-  /* Hero */
-  .hero { position: relative; color: #fff; text-align: center; padding: 0; }
-  .hero-img { width: 100%; height: min(78vh, 720px); min-height: 460px; object-fit: cover; object-position: center 40%; }
-  .hero-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(20,63,92,0.15) 0%, rgba(20,63,92,0.55) 60%, rgba(20,63,92,0.8) 100%);
-    display: flex; flex-direction: column; justify-content: flex-end; align-items: center;
-    padding: 0 24px 64px;
+  /* Hero: text band on top, photo cropped below (no text over faces) */
+  .hero { color: #fff; text-align: center; padding: 0; position: relative; }
+  .hero-text { position: relative; padding: 40px 24px 28px; background: linear-gradient(180deg, var(--blue-dark), var(--blue)); }
+  .hero-text::after {
+    content: ""; position: absolute; left: 0; right: 0; top: 100%; z-index: 1; pointer-events: none;
+    height: min(4vw, 56px);
+    background: linear-gradient(180deg, var(--blue), rgba(29,90,128,0));
   }
-  .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: 0.14em; margin: 0 0 0.5rem; text-shadow: 0 2px 12px rgba(0,0,0,0.3); }
-  .hero p { font-size: 1.2rem; max-width: 640px; margin: 0 auto 1.5rem; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }
+  .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.6rem); letter-spacing: 0.14em; margin: 0 0 0.4rem; line-height: 1.1; }
+  .hero p { font-size: 1.15rem; max-width: 640px; margin: 0 auto 1.2rem; }
+  .hero .btn-row { margin: 0; }
+  .hero-img { width: 100%; aspect-ratio: 2.2 / 1; object-fit: cover; object-position: center 60%; }
 
   /* Buttons (a paragraph of only links) */
   .btn {
@@ -145,6 +152,10 @@
   /* People: columns, not boxes */
   #people .card { background: none; box-shadow: none; padding: 0; }
   #people .card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: var(--radius); margin-bottom: 1rem; }
+  #people .grid { grid-template-columns: repeat(2, 1fr); gap: 48px 40px; }
+  #people .card:first-child { grid-column: 1 / -1; max-width: 760px; }
+  #people .card:last-child:nth-child(even) { grid-column: 1 / -1; }
+  #people .card img { aspect-ratio: 1 / 1; }
 
   /* Footer */
   footer { background: var(--blue-dark); color: #d6e4ee; padding: 56px 0 40px; text-align: center; }
@@ -160,8 +171,9 @@
     body { font-size: 17px; }
     section { padding: 52px 0; }
     .nav { display: none; }
-    .hero-img { height: min(70vh, 600px); }
     #rehearsals .wrap > ul { columns: 1; }
+    #people .grid { grid-template-columns: 1fr; }
+    .hero-text { padding: 32px 20px 24px; }
   }
 </style>
 </head>
@@ -184,10 +196,10 @@
 <main id="top">
 
 <section class="hero">
-  <img class="hero-img" src="images/hero.jpg" alt="One Voice choir members and musicians smiling together after a concert">
-  <div class="hero-overlay">
+  <div class="hero-text">
 {{hero}}
   </div>
+  <img class="hero-img" src="images/hero.jpg" alt="One Voice choir members and musicians smiling together after a concert">
 </section>
 
 <section id="season">

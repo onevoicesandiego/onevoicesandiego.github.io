@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Voice San Diego | Community Choir</title>
+<meta name="description" content="One Voice is an all-levels community choir in San Diego singing simple, beautiful spiritual songs. Spring 2027 season: Jan 13 to May 2. First rehearsal is free and open to all.">
+<meta property="og:title" content="One Voice San Diego: Sing With Us!">
+<meta property="og:description" content="All-levels community choir. Spring 2027: open first rehearsal Jan 13. Big Sing Season Finale May 2 at Balboa Park Recital Hall.">
+<meta property="og:image" content="https://onevoicesandiego.org/images/hero.jpg">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<!-- Built from content.md + template.html by build.py. Don't edit index.html directly. -->
+<style>
+  :root {
+    --blue: #1d5a80;
+    --blue-dark: #143f5c;
+    --sky: #eaf3fa;
+    --gold: #c8962e;
+    --gold-soft: #f7efdf;
+    --ink: #2a2a2a;
+    --muted: #5d6670;
+    --paper: #fffdf9;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body {
+    margin: 0;
+    font-family: "Lora", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--blue); }
+  h1, h2, h3, .nav a, .btn, .eyebrow {
+    font-family: "Josefin Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  h2 {
+    font-size: 1.9rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin: 0 0 1.2rem;
+    line-height: 1.2;
+  }
+  h3 { font-size: 1.2rem; letter-spacing: 0.05em; margin: 0 0 0.6rem; color: var(--blue-dark); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 72px 0; }
+  section.alt { background: var(--sky); }
+  section.warm { background: var(--gold-soft); }
+  .wrap > p:first-of-type { font-size: 1.1rem; }
+
+  /* Header */
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,253,249,0.95);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid #e6e1d6;
+  }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 8px; padding-bottom: 8px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand img { width: 52px; height: 52px; }
+  .brand span { font-family: "Josefin Sans", sans-serif; font-weight: 700; letter-spacing: 0.2em; color: var(--blue); font-size: 1rem; }
+  .nav { display: flex; gap: 20px; flex-wrap: wrap; justify-content: flex-end; }
+  .nav a { text-decoration: none; color: var(--blue-dark); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; }
+  .nav a:hover { color: var(--gold); }
+
+  /* Hero */
+  .hero { position: relative; color: #fff; text-align: center; padding: 0; }
+  .hero-img { width: 100%; height: min(78vh, 720px); min-height: 460px; object-fit: cover; object-position: center 40%; }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(20,63,92,0.15) 0%, rgba(20,63,92,0.55) 60%, rgba(20,63,92,0.8) 100%);
+    display: flex; flex-direction: column; justify-content: flex-end; align-items: center;
+    padding: 0 24px 64px;
+  }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: 0.14em; margin: 0 0 0.5rem; text-shadow: 0 2px 12px rgba(0,0,0,0.3); }
+  .hero p { font-size: 1.2rem; max-width: 640px; margin: 0 auto 1.5rem; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }
+
+  /* Buttons (a paragraph of only links) */
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.95rem;
+    padding: 14px 28px; border-radius: 999px;
+    background: var(--gold); color: #fff; border: 2px solid var(--gold);
+    transition: background 0.2s, color 0.2s;
+  }
+  .btn:hover { background: #fff; color: var(--gold); }
+  .btn.outline { background: transparent; color: var(--blue); border-color: var(--blue); }
+  .btn.outline:hover { background: var(--blue); color: #fff; }
+  .hero .btn.outline, footer .btn, .concert .btn.outline { color: #fff; border-color: #fff; }
+  .hero .btn.outline:hover, footer .btn:hover, .concert .btn.outline:hover { background: #fff; color: var(--blue); }
+  footer .btn { background: transparent; }
+  .btn-row { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin: 1.5rem 0; }
+  .card .btn-row { justify-content: flex-start; margin: 0.5rem 0 0; }
+  .card .btn { padding: 0; border: 0; background: none; color: var(--blue); text-transform: none; letter-spacing: 0; font-family: "Lora", Georgia, serif; font-weight: 400; font-size: 1rem; text-decoration: underline; }
+
+  .eyebrow { display: inline-block; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 0.6rem; }
+  blockquote {
+    background: #fff; border-left: 5px solid var(--gold);
+    padding: 18px 22px; border-radius: var(--radius); margin: 1.5rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  }
+  blockquote p { margin: 0; }
+
+  /* Cards (### headings) */
+  .grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 32px; }
+  .card { background: #fff; border-radius: var(--radius); padding: 28px; box-shadow: 0 2px 14px rgba(20,63,92,0.07); }
+  .card > :last-child { margin-bottom: 0; }
+  .card ul { padding-left: 1.2rem; }
+
+  /* Section photos */
+  section .wrap > p > img { border-radius: var(--radius); width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin: 0.5rem 0 1rem; }
+
+  /* Rehearsal list */
+  #rehearsals .wrap > ul { columns: 2; column-gap: 48px; padding-left: 1.2rem; margin: 1.5rem 0; }
+  #rehearsals .wrap > ul li { margin-bottom: 0.4rem; break-inside: avoid; }
+  #rehearsals .wrap > ul strong { color: var(--blue-dark); }
+
+  /* Concert */
+  .concert { background: var(--blue); color: #fff; }
+  .concert h2 { color: #fff; }
+  .concert .eyebrow { color: #f2c86b; }
+  .concert a { color: #fff; }
+  .concert .wrap > ul { list-style: none; padding: 0; margin: 1.5rem 0; font-family: "Josefin Sans", sans-serif; font-size: 1.15rem; letter-spacing: 0.03em; line-height: 1.9; }
+  .concert .wrap > ul strong { color: #f2c86b; }
+
+  /* Register steps */
+  #register .wrap > ol { counter-reset: step; list-style: none; padding: 0; margin: 2rem 0; }
+  #register .wrap > ol > li { position: relative; padding: 0 0 1.4rem 64px; }
+  #register .wrap > ol > li::before {
+    counter-increment: step; content: counter(step);
+    position: absolute; left: 0; top: -2px;
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--blue); color: #fff;
+    font-family: "Josefin Sans", sans-serif; font-weight: 700; font-size: 1.2rem;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* People: columns, not boxes */
+  #people .card { background: none; box-shadow: none; padding: 0; }
+
+  /* Footer */
+  footer { background: var(--blue-dark); color: #d6e4ee; padding: 56px 0 40px; text-align: center; }
+  footer h2 { color: #fff; }
+  footer a { color: #fff; }
+  .social { display: flex; justify-content: center; gap: 18px; margin: 1.2rem 0 2rem; }
+  .social a { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.6); }
+  .social a:hover { background: rgba(255,255,255,0.15); }
+  .social svg { width: 22px; height: 22px; fill: #fff; }
+  .fine { font-size: 0.85rem; color: #9fb7c9; margin-top: 2rem; }
+
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    section { padding: 52px 0; }
+    .nav { display: none; }
+    .hero-img { height: min(70vh, 600px); }
+    #rehearsals .wrap > ul { columns: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/logo.jpg" alt="One Voice San Diego logo"><span>ONE VOICE</span></a>
+    <nav class="nav">
+      <a href="#season">Season</a>
+      <a href="#rehearsals">Rehearsals</a>
+      <a href="#concert">Concert</a>
+      <a href="#register">Register</a>
+      <a href="#people">Facilitators</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <img class="hero-img" src="images/hero.jpg" alt="One Voice choir members and musicians smiling together after a concert">
+  <div class="hero-overlay">
+<h1>SING WITH US!</h1>
+<p>Experience the joy of singing together as one voice. One Voice is back for Spring 2027.</p>
+<div class="btn-row"><a class="btn" href="https://forms.gle/6V9eSZTPR38U1FPZ9">Register Here</a> <a class="btn outline" href="#rehearsals">Free First Rehearsal: Jan 13</a></div>
+  </div>
+</section>
+
+<section id="season">
+  <div class="wrap">
+<span class="eyebrow">Spring 2027 · Jan 13 to May 2</span>
+<h2>This Season</h2>
+<p>This season we'll sing simple, beautiful spiritual songs, many written by members of our own community, including Amanda Rose and Clayton Connolly.</p>
+<p>We'll learn the songs and a few harmonies together. The arrangements won't be set in stone. We'll leave space for the parts to come together as we sing, and for new music to arise.</p>
+<blockquote>
+<p><strong>The heart of the season:</strong> finding gentleness with ourselves and each other, so gratitude and joy can show up moment to moment.</p>
+</blockquote><div class="grid"><div class="card"><h3>All levels welcome</h3>
+<p>No reading music needed. If you love to sing, you belong here.</p></div><div class="card"><h3>Practice at home</h3>
+<p>Practice tracks for harmonies and recordings of each rehearsal are shared in Google Drive.</p></div><div class="card"><h3>Live music</h3>
+<p>Live musicians join us along the way, and the whole band plays at our concert.</p></div></div>
+  </div>
+</section>
+
+<section id="rehearsals" class="alt">
+  <div class="wrap">
+<span class="eyebrow">Wednesdays · 6:30 to 8:45 PM</span>
+<h2>Rehearsals</h2>
+<p>We meet on Wednesdays, about every other week. <strong>Our first rehearsal on Jan 13 is free and open to everyone.</strong> Come try it out! New singers can join through our second rehearsal on Jan 27.</p>
+<ul>
+<li><strong>Wed, Jan 13:</strong> open first rehearsal (free!)</li>
+<li><strong>Wed, Jan 27:</strong> last day to join</li>
+<li><strong>Wed, Feb 10</strong></li>
+<li><strong>Wed, Feb 24</strong></li>
+<li><strong>Wed, Mar 10</strong></li>
+<li><strong>Wed, Mar 24</strong></li>
+<li><strong>Wed, Apr 7</strong></li>
+<li><strong>Wed, Apr 21</strong></li>
+<li><strong>Wed, Apr 28:</strong> final rehearsal</li>
+</ul><div class="grid"><div class="card"><h3>Where we practice</h3>
+<p>First United Methodist Church of San Diego<br>
+2111 Camino Del Rio S, San Diego, CA 92108</p>
+<p>Look for us in the <strong>Music Center</strong>, between lots P4 and P5. Plenty of free parking on site.</p>
+<p><strong>Jan 13 only:</strong> we meet in the Hall, not the Music Center.</p>
+<div class="btn-row"><a class="btn" href="https://maps.google.com/?q=2111+Camino+Del+Rio+S,+San+Diego,+CA+92108">Get directions</a></div></div><div class="card"><h3>Good to know</h3>
+<p>In person only. No Zoom this season.</p>
+<p>Basic recordings are posted after each rehearsal.</p>
+<p>Members with small children are welcome to bring them. Please read our <a href="https://docs.google.com/document/d/1mfhkk-XEzL73wTMx9NMPzi-DL9-IphqVJfDtCNNhe5o/edit?usp=sharing">guidelines for families</a>.</p></div></div>
+  </div>
+</section>
+
+<section id="concert" class="concert">
+  <div class="wrap">
+<span class="eyebrow">Season Finale</span>
+<h2>Big Sing Concert</h2>
+<p><img alt="The whole room singing together, arms raised, at a One Voice concert" src="images/big-sing.jpg" /></p>
+<p>It's a Big Sing! The audience joins in, so bring your friends and family and fill the hall with song.</p>
+<ul>
+<li><strong>When:</strong> Sunday, May 2, 2027</li>
+<li><strong>Time:</strong> Doors 5:45 PM · Singing 6:00 to 7:30 PM</li>
+<li><strong>Where:</strong> Balboa Park Recital Hall</li>
+</ul>
+<p><em>Tickets on sale soon. Check back here for details.</em></p>
+  </div>
+</section>
+
+<section id="register" class="warm">
+  <div class="wrap">
+<span class="eyebrow">Space is limited to 50 singers</span>
+<h2>How to Register</h2>
+<p><strong>$275 for the whole season:</strong> 9 rehearsals plus the concert. The $100 deposit holds your spot and is non-refundable.</p>
+<ol>
+<li><strong>Fill out the registration form.</strong><br><a href="https://forms.gle/6V9eSZTPR38U1FPZ9">Open the form</a></li>
+<li><strong>Send your $100 deposit by PayPal.</strong><br>Choose "friends &amp; family" and put your email and phone in the payment note.<br><a href="https://www.paypal.com/paypalme/onevoicesd">Pay the deposit</a></li>
+<li><strong>Pay the $175 balance by Wed, Jan 27.</strong><br>Cash is preferred. PayPal or Zelle work too.<br>Zelle: onevoicesandiego@gmail.com</li>
+</ol>
+<div class="btn-row"><a class="btn" href="https://forms.gle/6V9eSZTPR38U1FPZ9">Register Here</a> <a class="btn outline" href="mailto:onevoicesandiego@gmail.com?subject=Please%20add%20me%20to%20the%20One%20Voice%20email%20list">Join Our Email List</a></div>
+  </div>
+</section>
+
+<section id="people">
+  <div class="wrap">
+<h2>One Voice Facilitators</h2>
+<p><img alt="Maddie Hamann directing the One Voice choir in concert" src="images/facilitators.jpg" /></p><div class="grid"><div class="card"><h3>Maddie Hamann, Director</h3>
+<p>Maddie is the director of One Voice Choir this season and has been directing the choir since the spring of 2022. From a young age, she was immersed in choral music, and participated in local, church, state, and national choirs throughout grade school.</p>
+<p>After losing touch with music during her time in grad school, Maddie more recently came across the tradition of Circle Singing: singing nondenominational spiritual music for the pure joy of being together in song. Maddie is thrilled to be able to share her skills and this beautiful tradition and lineage of song, which is the birthright of every one of us.</p></div><div class="card"><h3>Our Musicians</h3>
+<p>This season we're joined by Misty Tomasino, Amanda Rose, Ivan Durst, and Steven Fero.</p>
+<p>Not every musician comes to every rehearsal, but they'll all be with us at the concert! Full bios coming soon.</p></div></div>
+  </div>
+</section>
+
+<section id="recordings" class="alt">
+  <div class="wrap">
+<h2>Rehearsal Recordings</h2>
+<p>Spring 2027 recordings will be posted here after each rehearsal. See you Jan 13!</p><div class="grid"><div class="card"><h3>Archive: Spring 2026 recordings</h3>
+<ul>
+<li><a href="https://youtu.be/Yg26MHMrN0k">Session 1 · Jan 28, 2026</a></li>
+<li><a href="https://youtu.be/QgkTbs7L5l8">Session 2 · Feb 11, 2026</a></li>
+<li><a href="https://youtu.be/ow_3V8DJM0o">Session 3 · Feb 25, 2026</a></li>
+<li><a href="https://youtu.be/nv1U9-HxAF8">Session 4 · Mar 11, 2026</a></li>
+<li><a href="https://youtu.be/SdlEWLHq6IA">Session 5 · Mar 25, 2026</a></li>
+<li><a href="https://youtu.be/l3FOJ2gFwOU">Session 6 · Apr 15, 2026</a></li>
+</ul></div></div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+<h2>Connect With Us</h2>
+<p>Questions? Want to join the email list? We'd love to hear from you.</p>
+<div class="btn-row"><a class="btn" href="mailto:onevoicesandiego@gmail.com">onevoicesandiego@gmail.com</a></div>
+    <div class="social">
+      <a href="https://instagram.com/onevoice_sd" aria-label="One Voice on Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 2c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.4a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8zm0 7.2a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61557108866551" aria-label="One Voice on Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5v3.2h2.7v8.1h3.3z"/></svg>
+      </a>
+    </div>
+    <p class="fine">&copy;2027 One Voice San Diego</p>
+  </div>
+</footer>
+
+</body>
+</html>
